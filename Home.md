@@ -1,1 +1,2 @@
-Welcome to the component-based-development wiki!
+# Component Based Development
+A training workshop
