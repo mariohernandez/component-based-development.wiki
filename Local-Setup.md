@@ -13,6 +13,23 @@ This repo includes everything you need to set up a [Lando-based](https://docs.de
 </article>
 ```
 
+```
+{% embed '@components/card/card.twig' with {
+    attributes: attributes,
+    title_prefix: title_prefix,
+    title_suffix: title_suffix,
+    heading: heading,
+    cover_image: content.field_main_image|render|trim is not empty ? content.field_main_image,
+    card_content: content.card_content
+  } only
+%}
+  {% block card_content %}
+    <h3>This is a custom title</h3>
+    {{ card_content }}
+  {% endblock %}
+{% endembed %}
+```
+
 ### 1. Install Lando, along wth dependencies (Docker).
 Lando is a free, open source, cross-platform, local development environment tool built on Docker container technology. See the documentation [https://docs.devwithlando.io/installation/installing.html](https://docs.devwithlando.io/installation/installing.html)
 
