@@ -4,7 +4,7 @@ This training workshop is most effective when following along with the exercises
 
 Lando is a free, open source, cross-platform, local development environment tool built on Docker container technology.
 
-* [Install Lando and Docker]*(https://docs.devwithlando.io/installation/installing.html)
+* [Install Lando and Docker](https://docs.devwithlando.io/installation/installing.html)
 
 **IMPORTANT**
 * **Docker is required**
