@@ -6,6 +6,7 @@
     <ul>
        <li><a href="components-architecture">Components Architecture</a></li>
        <li><a href="best-practices">Best Practices</a></li>
+       <li><a href="drupal-attributes">Drupal Attributes</li>
     </ul>
   </li>
 </ul>
