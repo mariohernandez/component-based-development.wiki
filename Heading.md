@@ -5,9 +5,9 @@ Now that we have some basic idea of the various pieces for building a component,
 1. Inside `heading.yml` copy the following code:
 
 ```yml
-title: "I love movies"
+title: "DrupalCon Seattle 2019"
 ```
-We just created key/value pair for the heading with a key of **title** and **value** of _I love movies_.
+We just created key/value pair for the heading with a key of **title** and **value** of _DrupalCon Seattle 2019_.
 
 
 1. Inside the **heading** directory create a new file called **heading.twig**.
@@ -37,9 +37,9 @@ Let's re-work the heading component so we make it more dynamic and we have the a
 Update `heading.yml` to look like this:
 ```yml
 heading:
-  title: "DrupalCon Seattle"
+  title: "DrupalCon Seattle 2019"
   url: "#"
-  heading_level: 2
+  heading_level:
   modifier:
 ```
 In addition to the `title` key, we've added `url`, `heading_level`, and `modifier`. These three new keys will make the component more dynamic.
@@ -63,7 +63,7 @@ Update the twig code to look like this:
 Let's break things down to explain what's happening here since the twig code has significantly changed:
 
 * We've assigned a default value of 2 (h2) to the heading level variable. This value can be changed per use case if needed.
-* We are passing the "modifier" variable so we can apply custom css modifier when we use the heading.
+* We are passing the `modifier` variable so we can apply custom css modifier when we use the heading.
 * In addition, we are preparing for when we integrate this component with Drupal by applying the attributes array which will provide us with Drupal's specific functionality. More on this later.
 * Finally, as previously mentioned, if a url is present when populating the heading field, we wrap the title in a `<a>` tag, otherwise print the title as plain text.
 
