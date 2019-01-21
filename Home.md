@@ -3,7 +3,7 @@ _A training workshop by [Mediacurrent](https://mediacurrent.com)_.
 
 This is a training workshop intended to teach you everything you need to know to successfully build and integrate components with Drupal 8.
 _Component based development is typically broken down in 3 parts_:
-* Building stand-alone components in Twig using KSS Node.
+* Building stand-alone components in Twig using Pattern lab.
 * Building Drupal's back-end
 * Integrating components with Drupal.
 
