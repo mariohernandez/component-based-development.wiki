@@ -13,6 +13,7 @@
   <li>Building Components
     <ul>
        <li><a href="eyebrow">Eyebrow</a></li>
+       <li><a href="heading">Heading</a></li>
     </ul>
   </li>
 </ul>
