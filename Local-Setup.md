@@ -1,5 +1,18 @@
 This repo includes everything you need to set up a [Lando-based](https://docs.devwithlando.io/) local develop environment of Drupal, along with the required front end tools (Node, Gulp, etc.) For best results, follow these steps for completing the setup of your local development environment.
 
+```
+<article class="card
+  {{ attributes ? attributes.class }}"
+  {{ attributes ? attributes|without(class) }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+  ...
+  {% block card_content %}
+    {{ card_content }}
+  {% endblock %}
+</article>
+```
+
 ### 1. Install Lando, along wth dependencies (Docker).
 Lando is a free, open source, cross-platform, local development environment tool built on Docker container technology. See the documentation [https://docs.devwithlando.io/installation/installing.html](https://docs.devwithlando.io/installation/installing.html)
 
