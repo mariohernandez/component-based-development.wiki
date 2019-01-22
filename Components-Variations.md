@@ -24,8 +24,6 @@ button:
 * If we wanted another variation for a large button for example, we would create a new `.yml` file with the name of our variation (i.e. `button~large.yml`), and the value for **modifier** would be `button--large`.
 
 
-We just created an object for the button with key/value **text**, **url**, **type**, and **modifier**.
-
 ## Updating the button styles
 Now that we have a new button variaton let's add css styles to it.
 
