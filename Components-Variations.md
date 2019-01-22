@@ -30,7 +30,7 @@ Now that we have a new button variaton let's add css styles to it.
 * Edit the `button.scss` so the styles look like this:
 ```scss
 .button {
-  ... (original styles)
+  ... 
 
   &:hover,
   &:focus {
