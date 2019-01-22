@@ -19,7 +19,7 @@ button:
 
 * You may have noticed the file name we just created uses a tilde symbol (`~`).  This allows Pattern Lab to render a new instance of the button component.
 
-* The value for **modifier** is what Pattern Lab uses as the component's modifier class.  In addition, All styles and markup we already wrote will remain the same.
+* The value for **modifier** is what Pattern Lab uses as the component's modifier class.
 
 * If we wanted another variation for a large button for example, we would create a new `.yml` file with the name of our variation (i.e. `button~large.yml`), and the value for **modifier** would be `button--large`.
 
