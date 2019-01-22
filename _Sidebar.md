@@ -15,7 +15,7 @@
        <li><a href="eyebrow">Eyebrow</a></li>
        <li><a href="heading">Heading</a></li>
        <li><a href="button">Button</a></li>
-       <li><a href="variations">Component Variations</a></li>
+       <li><a href="components-variations">Component Variations</a></li>
     </ul>
   </li>
 </ul>
