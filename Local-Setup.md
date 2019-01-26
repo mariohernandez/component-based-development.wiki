@@ -4,6 +4,16 @@ This training workshop is most effective when following along with the exercises
 
 Lando is a free, open source, cross-platform, local development environment tool built on Docker container technology.
 
+### System requirements
+Sorry, this is only going to work if you have a fairly new computer.  According to the Lando documentation you will need one of the following:
+
+* macOS 10.10+ (May need command line tools installed)
+* Windows 10 Pro+ (or equivalent) with Hyper-V running
+* Linux (with kernel version 4.x or higher)
+So far, we have tested only with macOS 10.13 (High Sierra) and 10.14 (Mojave).
+
+Run the installer.  At least on a Mac, this installs Lando along with Docker for Mac.  You can also install Docker first. Optionally, you can install Docker first: the Lando installer has not been updated with the latest version of Docker.
+
 * [Install Lando and Docker](https://docs.devwithlando.io/installation/installing.html)
 
 **IMPORTANT**
