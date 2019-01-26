@@ -18,12 +18,7 @@ Run the installer.  At least on a Mac, this installs Lando along with Docker for
 
 **IMPORTANT**
 * **Docker is required**
-
   Docker makes it possible to build containers for any of the third party integrations required in your environment.  If you already have Docker installed you don't need to install it again as part of Lando's installation.
-
-* **A word about OSX**
-
-  If you are using Mac OS, you may need to install OSX's Command Line Tools.
 
 ## 2. Clone the repo
 
